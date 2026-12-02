@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# TMA3084 Software Engineering Lab - Lab 7 103557 
+# TMA3084 Software Engineering Lab - Lab 6 103557 
 # hotel_booking
 
 A new Flutter project.
